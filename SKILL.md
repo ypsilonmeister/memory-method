@@ -1,7 +1,7 @@
 ---
 name: memory-method
 description: |
-  How to write and read persistent memory so stored lessons stay trustworthy. When recording: attach provenance (source), type (fact / user decision / unadopted proposal / hypothesis), and freshness conditions. When recalling: check for newer corrections, check the type, and verify the source is traceable before a stored item drives an action or a claim. Apply whenever you save anything to a memory file, project notes, or a lessons list, and whenever a stored note is about to drive an action, a recommendation, or a factual claim.
+  How to write and read persistent memory so stored lessons stay trustworthy. When recording: attach provenance (source), type (fact / user decision / unadopted proposal / hypothesis), and freshness conditions. When recalling: check for newer corrections, check the type, verify the source is traceable, and check freshness before a stored item drives an action or a claim. Apply whenever you save anything to a memory file, project notes, or a lessons list, and whenever a stored note is about to drive an action, a recommendation, or a factual claim.
 ---
 
 # Memory Method — 記憶の書き方・読み方
@@ -22,6 +22,9 @@ description: |
 1. より新しい訂正がないか。訂正は元の項目より優先する。
 2. 種別は何か。未採用の提案を決定として扱わない。仮説を事実として扱わない。
 3. 出典をたどれるか。たどれない項目は仮説として扱う。
+4. **鮮度の条件を満たしているか。** 有効期限を過ぎていないか、失効のきっかけとなるイベントが起きていないかを確認する。期限切れ、イベント発生済み、または条件の記載がないなどで鮮度を判断できない項目は、出典で現在も有効だと再確認できるまで行動や主張の根拠に使わない。「期限なし」「失効イベントなし」と明記されている場合は、その条件の確認を済ませてよい。
+
+たとえば、「旧申請フォームは6月30日まで利用可」という記憶を7月1日以降に参照したら、運用案内で現行のフォームを確認する。「担当変更まで窓口はAチーム」と記録されていて担当変更があった場合や、そもそも窓口情報の鮮度条件が不明な場合は、最新の担当表で確認できるまでAチームを窓口として案内しない。
 
 不可逆な操作・対外送信・金銭や健康に関わる判断では、この確認を省略しない。
 
